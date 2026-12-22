@@ -1,5 +1,15 @@
 # PF1 Custom Variables
 
+## Project versions
+
+| System | Source | Version |
+| --- | --- | --- |
+| PF1 v11 | repository root | 1.4.6 |
+| PF1 v12 | `pf1-v12/` | 2.0.0-alpha.5 |
+
+The versioned distributions are in `dist/`. Pre-release versions are marked `alpha`.
+
+
 This is a Foundry VTT v13 retrofit inspired by MKAh/Mana's archived `mkah-pf1-custom-vars` module for Pathfinder 1e.
 
 It targets PF1 v11.10-v11.11 on Foundry v13.
