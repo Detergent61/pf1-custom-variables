@@ -1,0 +1,46 @@
+{
+  "id": "pf1-custom-variables",
+  "title": "PF1 Custom Variables",
+  "description": "Adds actor and item custom variables plus world-wide PF1 change rules.",
+  "version": "1.4.6",
+  "authors": [
+    {
+      "name": "MKAh",
+      "url": "https://gitlab.com/mkahvi",
+      "discord": "manaflower",
+      "ko-fi": "mkahvi"
+    },
+    {
+      "name": "Retrofitted for actor and item variables"
+    }
+  ],
+  "esmodules": ["custom-vars.mjs"],
+  "styles": ["custom-vars.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "path": "lang/en.json"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13",
+    "maximum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf1",
+        "compatibility": {
+          "minimum": "11.10",
+          "verified": "11.11",
+          "maximum": "11.11"
+        }
+      }
+    ]
+  },
+  "license": "LICENSE",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "bugs": "https://gitlab.com/mkahvi/fvtt-micro-modules/-/issues"
+}

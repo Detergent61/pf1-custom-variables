@@ -1,0 +1,95 @@
+<section class="universal-rules-form">
+  <div class="rule-grid rule-header">
+    <span>{{localize "PF1CustomVariables.UniversalRules.Label"}}</span>
+    <span>{{localize "PF1CustomVariables.UniversalRules.Formula"}}</span>
+    <span>{{localize "PF1CustomVariables.UniversalRules.Operator"}}</span>
+    <span>{{localize "PF1CustomVariables.UniversalRules.Target"}}</span>
+    <span>{{localize "PF1CustomVariables.UniversalRules.Modifier"}}</span>
+    <span>{{localize "PF1CustomVariables.UniversalRules.Priority"}}</span>
+    <span></span>
+  </div>
+
+  <ol class="rule-list">
+    {{#each rules}}
+      <li class="rule-grid" data-rule-id="{{id}}">
+        <input type="text"
+          data-rule-field="label"
+          value="{{label}}"
+          placeholder="{{localize 'PF1CustomVariables.UniversalRules.Label'}}">
+        <input type="text"
+          data-rule-field="formula"
+          value="{{formula}}"
+          placeholder="floor(@var.example / 50)">
+        <select data-rule-field="operator">
+          {{#each operators}}
+            <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+          {{/each}}
+        </select>
+        <select data-rule-field="target">
+          {{#each targetGroups}}
+            <optgroup label="{{label}}">
+              {{#each targets}}
+                <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+              {{/each}}
+            </optgroup>
+          {{/each}}
+        </select>
+        <select data-rule-field="modifier">
+          {{#each modifiers}}
+            <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+          {{/each}}
+        </select>
+        <select data-rule-field="priority">
+          {{#each priorities}}
+            <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+          {{/each}}
+        </select>
+        <div class="rule-actions">
+          <button type="button"
+            class="move-rule"
+            data-rule-action="move-up"
+            {{#unless canMoveUp}}disabled{{/unless}}
+            data-tooltip="{{localize 'PF1CustomVariables.UniversalRules.MoveUp'}}">
+            <i class="fa-solid fa-arrow-up fa-fw"></i>
+          </button>
+          <button type="button"
+            class="move-rule"
+            data-rule-action="move-down"
+            {{#unless canMoveDown}}disabled{{/unless}}
+            data-tooltip="{{localize 'PF1CustomVariables.UniversalRules.MoveDown'}}">
+            <i class="fa-solid fa-arrow-down fa-fw"></i>
+          </button>
+          <button type="button"
+            class="delete-rule"
+            data-rule-action="delete"
+            data-tooltip="{{localize 'PF1CustomVariables.UniversalRules.Delete'}}">
+            <i class="fa-solid fa-trash-can fa-fw"></i>
+          </button>
+        </div>
+      </li>
+    {{/each}}
+  </ol>
+
+  <div class="rule-controls">
+    <button type="button" data-rule-action="add">
+      <i class="fa-solid fa-plus fa-fw"></i>
+      {{localize "PF1CustomVariables.UniversalRules.Add"}}
+    </button>
+    <button type="button" data-rule-action="export">
+      <i class="fa-solid fa-file-export fa-fw"></i>
+      {{localize "PF1CustomVariables.UniversalRules.Export"}}
+    </button>
+    <button type="button" data-rule-action="import">
+      <i class="fa-solid fa-file-import fa-fw"></i>
+      {{localize "PF1CustomVariables.UniversalRules.Import"}}
+    </button>
+    <input type="file" accept=".json,application/json" data-rule-import-file hidden>
+  </div>
+
+  <footer class="sheet-footer flexrow">
+    <button type="submit">
+      <i class="fa-solid fa-floppy-disk fa-fw"></i>
+      {{localize "PF1CustomVariables.UniversalRules.Save"}}
+    </button>
+  </footer>
+</section>

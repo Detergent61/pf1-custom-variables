@@ -1,0 +1,53 @@
+{
+  "PF1CustomVariables": {
+    "Title": "Custom Variables",
+    "SlugPlaceholder": "Variable name",
+    "FormulaPlaceholder": "Input formula here",
+    "Priority": "Evaluation Priority",
+    "Delete": "Delete",
+    "StackedTooltip": "Multiple variables use this name. Their evaluated totals are added together for actor roll data.",
+    "ActorInstructions": "Actor variables and variables stored on owned items are available in roll data using <code>@var.VARNAME</code>. Same-name entries are added together, including multiple entries on the same actor or item; inactive buff items do not contribute variables. Evaluation priority orders ready variables as Early, Normal, or Late, while referenced variables are still resolved first. Variables can be connected to PF1 changes through the Universal Variable Rules module setting.",
+    "ItemInstructions": "Variables defined here are stored on this item and are available in roll data using <code>@var.VARNAME</code>. Same-name entries on this item are added together. Owned items also add these variables to their actor. Evaluation priority orders ready variables as Early, Normal, or Late, while referenced variables are still resolved first.",
+    "Source": {
+      "Actor": "Actor",
+      "ActorTooltip": "Stored on this actor",
+      "ItemTooltip": "Stored on item: {name}"
+    },
+    "UniversalRules": {
+      "Title": "Universal Variable Rules",
+      "Open": "Configure Rules",
+      "Label": "Label",
+      "Formula": "Formula",
+      "Operator": "Operator",
+      "OperatorAdd": "Add",
+      "OperatorSet": "Set",
+      "Modifier": "Modifier",
+      "Target": "Target",
+      "Priority": "Rule Priority",
+      "Add": "Add Rule",
+      "Export": "Export JSON",
+      "Import": "Import JSON",
+      "ImportSuccess": "Loaded {count} rules into the editor. Review them and click Save Rules to apply them.",
+      "ImportInvalid": "Unable to import rules. Choose a JSON file with a valid rules array, such as a Universal Variable Rules export.",
+      "ImportReadError": "Unable to read the selected rules file.",
+      "MoveUp": "Move rule up",
+      "MoveDown": "Move rule down",
+      "Delete": "Delete Rule",
+      "Save": "Save Rules",
+      "InvalidRule": "One or more universal variable rules are invalid. Each rule requires a formula containing @var, a valid PF1 change target, an Add/Set operator, and a PF1 modifier type.",
+      "ModifierFlavor": "Universal variable rule"
+    },
+    "Validation": {
+      "BadSlug": "Variable name must be a valid slug and cannot contain periods.",
+      "RequiredSlug": "Variable name required.",
+      "BadFormula": "Valid formula required.",
+      "RequiredFormula": "Formula required."
+    },
+    "Notifications": {
+      "BadSlug": "Bad variable name: {slug}",
+      "BadFormula": "Bad formula: {formula}",
+      "EmptyFormula": "Empty formula",
+      "MissingFormula": "'{slug}' requires a formula before it can be saved."
+    }
+  }
+}

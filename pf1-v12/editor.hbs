@@ -1,0 +1,63 @@
+<div class="mkah-custom-vars{{#if showSource}} has-source{{/if}}">
+  <h3 class="form-header">
+    <span>
+      <i class="fa-solid fa-puzzle-piece" inert></i>
+      {{localize "PF1CustomVariables.Title"}}
+    </span>
+  </h3>
+
+  <ul class="formulas">
+    {{#each vars}}
+      <li class="custom-var source-{{sourceType}}{{#if stacked}} stacked{{/if}}{{#if builtIn}} placeholder{{/if}}{{#unless canDelete}} not-deletable{{/unless}}"
+        data-source-key="{{sourceKey}}"
+        data-entry-id="{{id}}"
+        data-variable-id="{{slug}}"
+        data-resolved="{{resolved}}">
+        <input type="text"
+          class="slug"
+          data-custom-var-input="slug"
+          placeholder="{{localize 'PF1CustomVariables.SlugPlaceholder'}}"
+          data-tooltip="@var.{{slug}}"
+          value="{{slug}}">
+        <input type="text"
+          class="custom-var-formula"
+          data-custom-var-input="formula"
+          placeholder="{{localize 'PF1CustomVariables.FormulaPlaceholder'}}"
+          value="{{formula}}">
+        <select class="priority"
+          data-custom-var-input="priority"
+          data-tooltip="{{localize 'PF1CustomVariables.Priority'}}"
+          {{#unless @root.isEditable}}disabled{{/unless}}>
+          {{#each priorities}}
+            <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+          {{/each}}
+        </select>
+        {{#if showSource}}
+          <span class="source" data-tooltip="{{sourceTooltip}}">
+            <i class="{{sourceIcon}} fa-fw" inert></i>
+          </span>
+        {{/if}}
+        {{#if stacked}}
+          <span class="status stacked" data-tooltip="{{stackedTooltip}}">
+            <i class="fa-solid fa-layer-group fa-fw" inert></i>
+          </span>
+        {{/if}}
+        <label class="value" data-tooltip="{{sourceTooltip}}">{{value}}</label>
+        {{#if @root.isEditable}}
+          <button type="button"
+            class="delete"
+            data-custom-var-action="delete"
+            {{#unless canDelete}}disabled{{/unless}}
+            data-tooltip="{{localize 'PF1CustomVariables.Delete'}}">
+            <i class="fa-solid fa-trash-can fa-fw"></i>
+          </button>
+        {{/if}}
+      </li>
+    {{/each}}
+  </ul>
+
+  <div class="instructions">
+    <i class="fa-solid fa-info-circle fa-fw"></i>
+    {{{instructions}}}
+  </div>
+</div>

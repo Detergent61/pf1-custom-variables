@@ -1,0 +1,220 @@
+.pf1 .mkah-custom-vars {
+  margin-top: 0;
+}
+
+.pf1 .mkah-custom-vars .formulas {
+  display: grid;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pf1 .mkah-custom-vars .custom-var {
+  align-items: center;
+  display: grid;
+  gap: 0.25rem;
+  grid-template-columns: minmax(7rem, 0.7fr) minmax(9rem, 1fr) minmax(5.5rem, 0.45fr) 1.4rem minmax(2.5rem, max-content) 1.75rem;
+}
+
+.pf1 .mkah-custom-vars.has-source .custom-var {
+  grid-template-columns: minmax(7rem, 0.7fr) minmax(9rem, 1fr) minmax(5.5rem, 0.45fr) 1.4rem 1.4rem minmax(2.5rem, max-content) 1.75rem;
+}
+
+.pf1 .mkah-custom-vars .custom-var input,
+.pf1 .mkah-custom-vars .custom-var select {
+  min-width: 0;
+}
+
+.pf1 .mkah-custom-vars .custom-var .slug {
+  grid-column: 1;
+}
+
+.pf1 .mkah-custom-vars .custom-var .custom-var-formula {
+  grid-column: 2;
+}
+
+.pf1 .mkah-custom-vars .custom-var .priority {
+  grid-column: 3;
+}
+
+.pf1 .mkah-custom-vars .custom-var input.error {
+  border-color: var(--color-level-error-border, #f00);
+}
+
+.pf1 .mkah-custom-vars .lil-resolved-formula {
+  display: none !important;
+}
+
+.pf1 .mkah-custom-vars .custom-var .source,
+.pf1 .mkah-custom-vars .custom-var .status {
+  align-items: center;
+  display: inline-flex;
+  justify-content: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pf1 .mkah-custom-vars .custom-var .source {
+  color: var(--color-text-dark-secondary, #555);
+  font-size: var(--font-size-13, 13px);
+  grid-column: 4;
+}
+
+.pf1 .mkah-custom-vars .custom-var .status.stacked {
+  color: var(--color-level-info, #2f7ecb);
+  font-size: var(--font-size-13, 13px);
+  grid-column: 4;
+}
+
+.pf1 .mkah-custom-vars.has-source .custom-var .status.stacked {
+  grid-column: 5;
+}
+
+.pf1 .mkah-custom-vars .custom-var .value {
+  grid-column: 5;
+  min-width: 2.5rem;
+  text-align: right;
+}
+
+.pf1 .mkah-custom-vars.has-source .custom-var .value {
+  grid-column: 6;
+}
+
+.pf1 .mkah-custom-vars .custom-var .delete {
+  align-items: center;
+  display: inline-flex;
+  grid-column: 6;
+  height: 1.75rem;
+  justify-content: center;
+  margin: 0;
+  min-width: 1.75rem;
+  padding: 0;
+}
+
+.pf1 .mkah-custom-vars.has-source .custom-var .delete {
+  grid-column: 7;
+}
+
+.pf1 .mkah-custom-vars .custom-var.placeholder .delete,
+.pf1 .mkah-custom-vars .custom-var.not-deletable .delete {
+  visibility: hidden;
+}
+
+.pf1 .mkah-custom-vars .instructions {
+  color: var(--color-text-dark-secondary, #555);
+  font-size: var(--font-size-12, 12px);
+  margin-top: 0.5rem;
+}
+
+.pf1 .mkah-custom-vars .instructions code {
+  user-select: all;
+}
+
+.pf1-custom-variable-rules .window-content {
+  overflow: hidden;
+  padding: 0.75rem;
+}
+
+.pf1-custom-variable-rules .universal-rules-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  height: 100%;
+  min-height: 0;
+}
+
+.pf1-custom-variable-rules .rule-list {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0 0.25rem 0 0;
+}
+
+.pf1-custom-variable-rules .rule-grid {
+  align-items: center;
+  display: grid;
+  gap: 0.35rem;
+  grid-template-columns:
+    minmax(8rem, 0.8fr)
+    minmax(14rem, 1.5fr)
+    minmax(5rem, 0.5fr)
+    minmax(11rem, 1fr)
+    minmax(9rem, 0.9fr)
+    minmax(6rem, 0.6fr)
+    6rem;
+}
+
+.pf1-custom-variable-rules .rule-header {
+  border-bottom: 1px solid var(--color-border-light-primary, #999);
+  flex: 0 0 auto;
+  font-weight: bold;
+  padding-bottom: 0.25rem;
+}
+
+.pf1-custom-variable-rules .rule-grid input,
+.pf1-custom-variable-rules .rule-grid select {
+  min-width: 0;
+  width: 100%;
+}
+
+.pf1-custom-variable-rules .rule-actions {
+  align-items: center;
+  display: flex;
+  gap: 0.15rem;
+  justify-content: flex-end;
+}
+
+.pf1-custom-variable-rules .rule-actions button {
+  align-items: center;
+  display: inline-flex;
+  height: 2rem;
+  justify-content: center;
+  margin: 0;
+  min-width: 2rem;
+  padding: 0;
+}
+
+.pf1-custom-variable-rules .rule-controls {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 0.5rem;
+  justify-content: flex-start;
+}
+
+.pf1-custom-variable-rules .rule-controls button {
+  flex: 0 0 auto;
+}
+
+.pf1-custom-variable-rules .sheet-footer {
+  flex: 0 0 auto;
+}
+
+.pf1-custom-variable-rules .sheet-footer button {
+  margin: 0;
+}
+.pf1-custom-actor-variables .window-content,
+.pf1-custom-actor-variables .actor-variables-content {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.pf1-custom-actor-variables .actor-variables-content {
+  flex: 1;
+}
+
+.pf1-custom-actor-variables .variables-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0.75rem;
+}
+
