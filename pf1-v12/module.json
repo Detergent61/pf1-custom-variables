@@ -2,7 +2,7 @@
   "id": "pf1-custom-variables",
   "title": "PF1 Custom Variables",
   "description": "Adds actor and item custom variables plus world-wide PF1 change rules.",
-  "version": "2.0.0-alpha.5",
+  "version": "2.0.5",
   "authors": [
     {
       "name": "MKAh",
@@ -14,8 +14,12 @@
       "name": "Retrofitted for actor and item variables"
     }
   ],
-  "esmodules": ["custom-vars.mjs"],
-  "styles": ["custom-vars.css"],
+  "esmodules": [
+    "custom-vars.mjs"
+  ],
+  "styles": [
+    "custom-vars.css"
+  ],
   "languages": [
     {
       "lang": "en",

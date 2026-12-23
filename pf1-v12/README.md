@@ -1,6 +1,6 @@
 # PF1 Custom Variables — PF1 v12 distribution
 
-Version **2.0.0-alpha.5** targets **PF1 12.x** on **Foundry VTT 14.370 or later within v14**. The reference versions are PF1 **12.0** and Foundry **14.371**.
+Version **2.0.5** targets **PF1 12.x** on **Foundry VTT 14.370 or later within v14**. The reference versions are PF1 **12.0** and Foundry **14.371**.
 
 This is an initial compatibility release. Automated checks use PF1 12.0's released change and target code with lightweight document fixtures. Full Foundry world operation and visual rendering still require in-world testing.
 
