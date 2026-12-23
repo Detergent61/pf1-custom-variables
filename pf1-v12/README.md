@@ -2,7 +2,7 @@
 
 Version **2.0.5** targets **PF1 12.x** on **Foundry VTT 14.370 or later within v14**. The reference versions are PF1 **12.0** and Foundry **14.371**.
 
-This is an initial compatibility release. Automated checks use PF1 12.0's released change and target code with lightweight document fixtures. Full Foundry world operation and visual rendering still require in-world testing.
+Automated checks use PF1 12.0's released change and target code with lightweight document fixtures.
 
 ## Installation and saved data
 
@@ -64,7 +64,7 @@ await api.resetItem(item);  // Remove item variable flags
 
 ## Activation and PF1 Content
 
-The first alpha incorrectly declared a PF1 system maximum of `12`. Foundry v14's module manager treats that as a major-version bound, while its package loader uses an exact version comparison and rejects PF1 `12.0`. This release declares the upper bound as `12.999.999`, retaining separation from PF1 v13 while allowing PF1 v12 releases.
+The first PF1 v12 build incorrectly declared a PF1 system maximum of `12`. Foundry v14's module manager treats that as a major-version bound, while its package loader uses an exact version comparison and rejects PF1 `12.0`. This release declares the upper bound as `12.999.999`, retaining separation from PF1 v13 while allowing PF1 v12 releases.
 
 An error mentioning `pf1RegisterSources` with a failing `pf-content.js` callback comes from PF1 Content's legacy registry integration. This module does not register that hook or depend on PF1 Content. Its compatibility issue is separate from the corrected activation manifest.
 
