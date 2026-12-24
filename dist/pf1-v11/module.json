@@ -11,11 +11,15 @@
       "ko-fi": "mkahvi"
     },
     {
-      "name": "Retrofitted for actor and item variables"
+      "name": "Detergent"
     }
   ],
-  "esmodules": ["custom-vars.mjs"],
-  "styles": ["custom-vars.css"],
+  "esmodules": [
+    "custom-vars.mjs"
+  ],
+  "styles": [
+    "custom-vars.css"
+  ],
   "languages": [
     {
       "lang": "en",
@@ -42,5 +46,8 @@
   "license": "LICENSE",
   "readme": "README.md",
   "changelog": "CHANGELOG.md",
-  "bugs": "https://gitlab.com/mkahvi/fvtt-micro-modules/-/issues"
+  "bugs": "https://gitlab.com/mkahvi/fvtt-micro-modules/-/issues",
+  "url": "https://github.com/Detergent61/pf1-custom-variables",
+  "manifest": "https://raw.githubusercontent.com/Detergent61/pf1-custom-variables/main/module.json",
+  "download": "https://github.com/Detergent61/pf1-custom-variables/releases/download/v1.4.6/pf1-custom-variables-1.4.6-pf1-v11-foundry.zip"
 }
